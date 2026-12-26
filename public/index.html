@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <script>
+    const [, routeName, serviceName] = location.pathname.split('/');
+    const anchors = {contacto:'visita',galeria:'galeria',privacidad:'privacidad',servicios:'servicios','en-construccion':'inicio'};
+    if (Object.hasOwn(anchors,routeName)) {
+      history.replaceState(null,'','/'+location.search+'#'+anchors[routeName]);
+    }
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e0c0b">
+  <title>Barbería en Usera, Madrid | The Brothers Barbershop</title>
+  <meta name="description" content="Cortes de pelo, degradados, arreglo de barba y afeitado clásico en Marcelo Usera 115, Madrid. Consulta precios, elige barbero y reserva cita en The Brothers.">
+  <meta name="robots" content="max-image-preview:large">
+  <meta property="og:site_name" content="The Brothers Barbershop">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:image:alt" content="Barbero perfilando un degradado en The Brothers, Usera">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="google-site-verification" content="Xlg9oX4smztc3lsS4s1ymsiTf94GwkmOdm2GHH433R0">
+  <noscript><style>#experiencia,.ticker,.controls,#menu,#theme,.tabs{display:none}#catalog>div+div{margin-top:32px}</style></noscript>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://thebrothers.es/#website",
+        "url": "https://thebrothers.es/",
+        "name": "The Brothers Barbershop",
+        "alternateName": "The Brothers",
+        "inLanguage": "es-ES",
+        "publisher": {
+          "@id": "https://thebrothers.es/#barberia"
+        }
+      },
+      {
+        "@type": "HairSalon",
+        "@id": "https://thebrothers.es/#barberia",
+        "name": "The Brothers Barbershop",
+        "url": "https://thebrothers.es/",
+        "description": "Barbería en Usera, Madrid, especializada en cortes de pelo, degradados, arreglo de barba y afeitado clásico.",
+        "foundingDate": "2016",
+        "logo": "https://thebrothers.es/logo512.png",
+        "image": [
+          "https://thebrothers.es/img/nueva-salon.webp",
+          "https://thebrothers.es/img/nueva-corte-detalle.webp",
+          "https://thebrothers.es/img/fachada-calle.webp"
+        ],
+        "telephone": "+34632818219",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Calle de Marcelo Usera, 115, Bajo",
+          "addressLocality": "Madrid",
+          "addressRegion": "Madrid",
+          "postalCode": "28026",
+          "addressCountry": "ES"
+        },
+        "areaServed": "Usera, Madrid",
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "opens": "10:00",
+          "closes": "21:00"
+        },
+        "hasMap": "https://www.google.com/maps/search/?api=1&query=The+Brothers+Barber+Shop+Marcelo+Usera+115+Madrid",
+        "sameAs": [
+          "https://www.instagram.com/the.brothers2016/",
+          "https://www.facebook.com/108980704849797",
+          "https://www.fresha.com/es/a/the-brothers-barbershop-madrid-calle-de-marcelo-usera-115-nxr7zeq3"
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="manifest" href="/manifest.json">
+  <meta property="og:url" content="https://thebrothers.es/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Barbería en Usera, Madrid | The Brothers Barbershop">
+  <meta property="og:description" content="Cortes de pelo, degradados, arreglo de barba y afeitado clásico en Marcelo Usera 115, Madrid. Consulta precios, elige barbero y reserva cita en The Brothers.">
+  <meta property="og:image" content="https://thebrothers.es/img/nueva-corte-detalle.webp">
+  <link rel="canonical" href="https://thebrothers.es/">
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="fonts/bebasneue.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="estudio.css">
+  <link rel="stylesheet" href="usera.css">
+  <link rel="stylesheet" href="oro.css">
+  <script defer src="app.js"></script>
+  <script defer src="estudio.js"></script>
+</head>
+<body id="inicio">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs><symbol id="i-ArrowUpRight" viewBox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></symbol>
+<symbol id="i-ArrowDown" viewBox="0 0 24 24"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></symbol>
+<symbol id="i-Star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"></path></symbol>
+<symbol id="i-ArrowLeft" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></symbol>
+<symbol id="i-ArrowRight" viewBox="0 0 24 24"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></symbol>
+<symbol id="i-Scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"></circle><path d="M8.12 8.12 12 12"></path><path d="M20 4 8.12 15.88"></path><circle cx="6" cy="18" r="3"></circle><path d="M14.8 14.8 20 20"></path></symbol>
+<symbol id="i-Coffee" viewBox="0 0 24 24"><path d="M10 2v2"></path><path d="M14 2v2"></path><path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1"></path><path d="M6 2v2"></path></symbol>
+<symbol id="i-Clock3" viewBox="0 0 24 24"><path d="M12 6v6h4"></path><circle cx="12" cy="12" r="10"></circle></symbol>
+<symbol id="i-MapPin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></symbol>
+<symbol id="i-Instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></symbol>
+<symbol id="i-CalendarDays" viewBox="0 0 24 24"><path d="M8 2v4"></path><path d="M16 2v4"></path><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M3 10h18"></path><path d="M8 14h.01"></path><path d="M12 14h.01"></path><path d="M16 14h.01"></path><path d="M8 18h.01"></path><path d="M12 18h.01"></path><path d="M16 18h.01"></path></symbol>
+<symbol id="i-MessageCircle" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path></symbol>
+<symbol id="i-X" viewBox="0 0 24 24"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></symbol>
+<symbol id="i-ChevronLeft" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"></path></symbol>
+<symbol id="i-ChevronRight" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"></path></symbol>
+<symbol id="i-ArrowLeftRight" viewBox="0 0 24 24"><path d="M8 3 4 7l4 4"></path><path d="M4 7h16"></path><path d="m16 21 4-4-4-4"></path><path d="M20 17H4"></path></symbol>
+<symbol id="i-Play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></symbol>
+<symbol id="i-Sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></symbol>
+<symbol id="i-Moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></symbol>
+<symbol id="i-ContactRound" viewBox="0 0 24 24"><path d="M16 2v2"></path><path d="M17.915 22a6 6 0 0 0-12 0"></path><path d="M8 2v2"></path><circle cx="12" cy="12" r="4"></circle><rect x="3" y="4" width="18" height="18" rx="2"></rect></symbol>
+<symbol id="i-Menu" viewBox="0 0 24 24"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></symbol></defs></svg>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#inicio"><span class="sign"><img src="/img/logo-b.webp" alt=""></span><span>The Brothers<small>Barbershop</small></span></a>
+    <nav id="quick"><a href="#servicios">Servicios</a><a href="#equipo">Equipo</a><a href="#galeria">Galería</a><a href="#visita">Visítanos</a></nav>
+    <div class="tools">
+      <a href="#reservar" class="btn">Reservar cita</a>
+      <button id="theme" aria-label="Activar modo claro"><svg class="icon" aria-hidden="true"><use href="#i-Sun"/></svg><svg class="icon" aria-hidden="true"><use href="#i-Moon"/></svg></button>
+      <button id="menu" aria-controls="links" aria-expanded="false" aria-label="Menú"><svg class="icon" aria-hidden="true"><use href="#i-Menu"/></svg><svg class="icon" aria-hidden="true"><use href="#i-X"/></svg></button>
+    </div>
+    <nav id="links" aria-label="Menú completo"><a href="#servicios">Servicios</a><a href="#equipo">Equipo</a><a href="#galeria">Galería</a><a href="#visita">Visítanos</a><a href="/tarjeta">Tarjeta digital</a><a class="btn book" href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer">Pedir cita en Fresha <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a></nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="shop-light" aria-hidden="true"></div>
+    <svg class="ceiling" viewBox="0 0 1440 235" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <div class="wrap intro">
+      <div>
+        <div class="kicker">Usera · Madrid · desde 2016</div>
+        <h1 class="lettering"><span>Tu estilo,</span> <em>frente al</em> <span>espejo.</span></h1>
+        <p>Cortes de pelo, degradados y afeitado clásico en nuestra barbería de Usera. Elige a tu barbero y reserva tu hora. El café lo ponemos nosotros.</p>
+        <div class="actions"><a href="#reservar" class="btn">Reservar cita <span><svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></span></a><a class="text-link" href="#servicios">Ver servicios y precios <span><svg class="icon" aria-hidden="true"><use href="#i-ArrowDown"/></svg></span></a></div>
+        <div class="chips"><strong><svg class="icon" aria-hidden="true"><use href="#i-Star"/></svg> 4,6</strong> · 445 reseñas en Google</div>
+      </div>
+      <div class="stage">
+        <div class="mirror" role="region" aria-label="Fotos de The Brothers">
+          <div class="ring" id="cover"><img class="selected" src="/img/nueva-corte-detalle.webp" fetchpriority="high" alt="Barbero perfilando un degradado en The Brothers"><img src="/img/nueva-risas.webp" alt="Cliente y barbero riendo en la barbería"><img src="/img/nueva-equipo-trabajando.webp" alt="El equipo trabajando en el local de Usera"></div>
+          <div class="plaque"><span class="sign monogram"><img src="/img/logo-b.webp" alt=""></span>
+          <div class="label top"><b>2026</b>Recién renovada</div>
+          <div class="label bottom"><b>20 servicios</b>7 barberos</div></div>
+        </div>
+        <div class="controls"><button id="back" aria-label="Foto anterior de portada"><svg class="icon" aria-hidden="true"><use href="#i-ArrowLeft"/></svg></button><span id="frame" aria-live="polite">01 / 03</span><button id="forward" aria-label="Foto siguiente de portada"><svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></button></div>
+      </div>
+    </div>
+    <div class="wrap rail"><a href="#visita">Marcelo Usera, 115 · Madrid</a><span class="barber-stripes" aria-hidden="true"></span><a href="#salon">Descubre la barbería &nbsp; <svg class="icon" aria-hidden="true"><use href="#i-ArrowDown"/></svg></a></div>
+  </section>
+  <div class="ticker" aria-hidden="true"></div>
+  <section class="wrap block split salon" id="salon">
+    <div class="collage">
+      <img src="/img/espejo-led.webp" loading="lazy" alt="Tocador iluminado">
+      <img src="/img/techo-led.webp" loading="lazy" alt="Techo de luz">
+      <img src="/img/sofa-chester.webp" loading="lazy" alt="Zona de espera">
+      <img src="/img/tocadores.webp" loading="lazy" alt="Sillones de barbería">
+    </div>
+    <div>
+      <div class="kicker">La nueva The Brothers</div>
+      <h2>Casa nueva.<br><em>Mismo trato de hermanos.</em></h2>
+      <p>Desde 2016 en la calle Marcelo Usera. En 2026 renovamos la casa con espejos de luz, madera de nogal y sillones clásicos. El café sigue corriendo por nuestra cuenta.</p>
+      <ul class="features">
+        <li><i><svg class="icon" aria-hidden="true"><use href="#i-Scissors"/></svg></i><div><b>Te asesoramos antes de cortar</b>Cuéntanos qué te gusta y cómo te peinas cada mañana.</div></li>
+        <li><i><svg class="icon" aria-hidden="true"><use href="#i-Coffee"/></svg></i><div><b>Café incluido</b>Relájate en el sofá mientras preparamos tu silla.</div></li>
+        <li><i><svg class="icon" aria-hidden="true"><use href="#i-Clock3"/></svg></i><div><b>Tu cita, a tu ritmo</b>Elige servicio, profesional y hora desde Fresha.</div></li>
+      </ul>
+      <div class="signature">Fe · Estilo · Transformación</div>
+    </div>
+  </section>
+  <section id="experiencia" aria-label="La experiencia en la barbería">
+    <div class="sticky">
+      <div class="wrap split steps">
+        <div id="slides" aria-hidden="true"></div>
+        <div class="story"><div class="kicker">Así se vive The Brothers</div><div id="scenes"></div></div>
+      </div>
+      <div id="progress"></div>
+    </div>
+  </section>
+  <div class="tint">
+    <section class="wrap block" id="servicios">
+      <div class="kicker">Cortes de pelo, barba y afeitado</div>
+      <h2>Precios <em>claros.</em></h2>
+      <div class="row"><p>Tarifas habituales orientativas. Comprueba en Fresha los servicios disponibles y el precio para tu fecha.</p><a class="btn book" href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer">Reservar ahora</a></div>
+      <p id="season" hidden>Del 19 de diciembre de 2026 al 1 de enero de 2027, Fresha anuncia tarifas especiales de Navidad. Corte 22 €, corte y barba 28 € y arreglo de barba 20 €.</p>
+      <div class="tabs" id="categories" role="group" aria-label="Tipo de servicio"></div>
+      <div id="catalog" aria-live="polite">
+        <div class="service-group">
+          <div class="summary"><img src="/img/corte-fade-clasico.webp" loading="lazy" alt=""><div><h3>Servicios sencillos</h3>Cortes y arreglos para el día a día.</div></div>
+          <div class="services">
+            <article>
+              <div class="row"><h4>Corte de pelo</h4><b>17 €</b></div>
+              <small>30 min</small><p>Degradado, tijera o corte clásico adaptado a tu cabello.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Corte de pelo en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+            <article>
+              <div class="row"><h4>Corte y barba</h4><b>desde 23 €</b></div>
+              <small>45 min</small><p>Combina el corte con el arreglo y perfilado de la barba.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Corte y barba en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+            <article>
+              <div class="row"><h4>Corte para niño</h4><b>17 €</b></div>
+              <small>25 min</small><p>Una sesión corta y tranquila para los pequeños.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Corte para niño en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+            <article>
+              <div class="row"><h4>Rasurado de cabeza y barba</h4><b>20 €</b></div>
+              <small>25 min</small><p>Afeitado de cabeza y arreglo de barba.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Rasurado de cabeza y barba en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+          </div>
+        </div>
+        <div class="service-group">
+          <div class="summary"><img src="/img/nueva-corte-detalle.webp" loading="lazy" alt=""><div><h3>Selección Premium</h3>Corte, lavado y cuidados faciales.</div></div>
+          <div class="services">
+            <article>
+              <div class="row"><h4>Barber King</h4><b>38,90 €</b></div>
+              <small>50 min</small><p>Corte, barba, exfoliación, mascarilla, toalla caliente y masaje capilar.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Barber King en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+            <article>
+              <div class="row"><h4>Hombre de negocios</h4><b>35,50 €</b></div>
+              <small>50 min</small><p>Corte, afeitado o barba, cuidado facial, lavado y peinado.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Hombre de negocios en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+            <article>
+              <div class="row"><h4>Relax & Fresh</h4><b>31 €</b></div>
+              <small>45 min</small><p>Corte y barba con masaje, crema mentolada y toalla caliente.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Relax & Fresh en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+            <article>
+              <div class="row"><h4>Experiencia Premium</h4><b>29,50 €</b></div>
+              <small>45 min</small><p>Corte, barba o afeitado, lavado y peinado.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Experiencia Premium en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+            <article>
+              <div class="row"><h4>Corte Premium</h4><b>23 €</b></div>
+              <small>35 min</small><p>Corte con mascarilla, lavado y peinado.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Corte Premium en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+          </div>
+        </div>
+        <div class="service-group">
+          <div class="summary"><img src="/img/nueva-risas.webp" loading="lazy" alt=""><div><h3>Exclusivos VIP</h3>Preparación y cuidado de la piel.</div></div>
+          <div class="services">
+            <article>
+              <div class="row"><h4>Arreglo de barba VIP</h4><b>20,99 €</b></div>
+              <small>25 min</small><p>Perfilado de barba con limpieza facial.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Arreglo de barba VIP en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+            <article>
+              <div class="row"><h4>Ritual de afeitado clásico</h4><b>18,99 €</b></div>
+              <small>25 min</small><p>Vapor, rasurado y limpieza de la piel.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Ritual de afeitado clásico en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+          </div>
+        </div>
+        <div class="service-group">
+          <div class="summary"><img src="/img/corte-diseno.webp" loading="lazy" alt=""><div><h3>Otros servicios</h3>Color, tratamientos y cejas.</div></div>
+          <div class="services">
+            <article>
+              <div class="row"><h4>Decoloración plata y ceniza</h4><b>desde 75 €</b></div>
+              <small>270 min</small><p>Aclarado y matiz en tonos fríos.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Decoloración plata y ceniza en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+            <article>
+              <div class="row"><h4>Limpieza facial</h4><b>19,50 €</b></div>
+              <small>60 min</small><p>Limpieza para retirar impurezas.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Limpieza facial en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+            <article>
+              <div class="row"><h4>Tinte negro</h4><b>18 €</b></div>
+              <small>20 min</small><p>Color uniforme y cobertura de canas.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Tinte negro en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+            <article>
+              <div class="row"><h4>Tinte para barba larga</h4><b>desde 13,50 €</b></div>
+              <small>20 min</small><p>Unifica el tono de la barba.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Tinte para barba larga en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+            <article>
+              <div class="row"><h4>Cejas con cera</h4><b>8 €</b></div>
+              <small>5 min</small><p>Depilación y definición de la forma.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Cejas con cera en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+            <article>
+              <div class="row"><h4>Diseño de cejas a navaja</h4><b>4 €</b></div>
+              <small>5 min</small><p>Repaso preciso del contorno.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Diseño de cejas a navaja en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+          </div>
+        </div>
+        <div class="service-group">
+          <div class="summary"><img src="/img/corte-gafas.webp" loading="lazy" alt=""><div><h3>Barbas</h3>Forma, longitud y contornos.</div></div>
+          <div class="services">
+            <article>
+              <div class="row"><h4>Arreglo de barba larga</h4><b>18 €</b></div>
+              <small>25 min</small><p>Recorte conservando la longitud.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Arreglo de barba larga en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+            <article>
+              <div class="row"><h4>Perfilado de barba</h4><b>15 €</b></div>
+              <small>20 min</small><p>Define las líneas de las mejillas y el cuello.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Perfilado de barba en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+            <article>
+              <div class="row"><h4>Cerquillo y barba</h4><b>15 €</b></div>
+              <small>25 min</small><p>Retoque de mantenimiento entre cortes.</p>
+              <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer" aria-label="Consultar Cerquillo y barba en Fresha">Reservar <svg class="icon" aria-hidden="true"><use href="#i-ArrowRight"/></svg></a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap block split" id="reservar">
+      <div>
+        <div class="kicker">Reserva online</div><h2>Tu hora,<br><em>tu barbero.</em></h2>
+        <p>Consulta la agenda de The Brothers en Fresha. Allí podrás elegir profesional y confirmar tu cita.</p>
+        <ol class="guide"><li>Elige el servicio</li><li>Escoge a tu barbero</li><li>Busca el día y la hora</li><li>Confirma tus datos en Fresha</li></ol>
+      </div>
+      <div class="booking">
+        <div class="row"><div class="brand"><span class="sign"><img src="/img/logo-b.webp" alt=""></span>The Brothers</div><small>Usera · Madrid</small></div>
+        <h3>Seleccionar servicios</h3>
+        <div id="bookingList"></div>
+        <a class="btn book" href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer">Ver disponibilidad en Fresha <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></a>
+      </div>
+    </section>
+  </div>
+  <section class="block center" id="equipo">
+    <div class="wrap">
+    <div class="kicker">El equipo</div>
+    <h2>Siete barberos.<br><em>Elige el tuyo.</em></h2>
+    <p>Conoce al equipo y elige a tu profesional en el segundo paso de Fresha.</p>
+    <div class="team">
+      <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer">
+        <div class="portrait"><img src="/img/equipo/juan-david.webp" alt="" loading="lazy"></div>
+        <h3>Juan David</h3><small>Barbero</small>
+        <span>Elegir en Fresha <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></span>
+      </a>
+      <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer">
+        <div class="portrait"><img src="/img/equipo/percy.webp" alt="" loading="lazy"></div>
+        <h3>Percy</h3><small>Barbero</small>
+        <span>Elegir en Fresha <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></span>
+      </a>
+      <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer">
+        <div class="portrait"><img src="/img/equipo/albaro.webp" alt="" loading="lazy"></div>
+        <h3>Álvaro</h3><small>Barbero</small>
+        <span>Elegir en Fresha <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></span>
+      </a>
+      <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer">
+        <div class="portrait"><img src="/img/equipo/joel-los-mina.webp" alt="" loading="lazy"></div>
+        <h3>Joel Los Mina</h3><small>Barbero</small>
+        <span>Elegir en Fresha <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></span>
+      </a>
+      <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer">
+        <div class="portrait"><img src="/img/equipo/yelis-heredia.webp" alt="" loading="lazy"></div>
+        <h3>Yelis Heredia</h3><small>Barbera</small>
+        <span>Elegir en Fresha <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></span>
+      </a>
+      <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer">
+        <div class="portrait"><img src="/img/equipo/elias.webp" alt="" loading="lazy"></div>
+        <h3>Elías</h3><small>Barbero</small>
+        <span>Elegir en Fresha <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></span>
+      </a>
+      <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer">
+        <div class="portrait"><img src="/img/equipo/edwin.webp" alt="" loading="lazy"></div>
+        <h3>Edwin</h3><small>Barbero</small>
+        <span>Elegir en Fresha <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></span>
+      </a>
+      <a href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer">
+        <div class="portrait"><svg class="icon" aria-hidden="true"><use href="#i-ArrowLeftRight"/></svg></div>
+        <h3>Cualquiera</h3><small>Máxima disponibilidad</small>
+        <span>Primer hueco <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></span>
+      </a>
+    </div>
+    </div>
+  </section>
+  <div class="tint">
+    <section class="block wrap" id="galeria">
+      <div class="kicker">Galería</div><h2>Cortes que <em>hablan solos.</em></h2>
+      <p>Fades, diseños, barbas y un vistazo a la nueva barbería.</p>
+      <div class="tabs" id="filters" role="group" aria-label="Filtrar fotos"></div>
+      <div id="photos">
+        <button data-group="1"><img loading="lazy" src="/img/corte-rizos-fade.webp" alt="Fade con rizos"><span aria-hidden="true">Fade con rizos</span></button>
+        <button data-group="1"><img loading="lazy" src="/img/corte-diseno.webp" alt="Diseño a máquina"><span aria-hidden="true">Diseño a máquina</span></button>
+        <button data-group="1"><img loading="lazy" src="/img/corte-gafas.webp" alt="Fade alto y barba"><span aria-hidden="true">Fade alto y barba</span></button>
+        <button data-group="2"><img loading="lazy" src="/img/nueva-risas.webp" alt="En el tocador"><span aria-hidden="true">En el tocador</span></button>
+        <button data-group="1"><img loading="lazy" src="/img/corte-nuca.webp" alt="Degradado en la nuca"><span aria-hidden="true">Degradado en la nuca</span></button>
+        <button data-group="1"><img loading="lazy" src="/img/barbero-trabajando.webp" alt="Repaso de los contornos"><span aria-hidden="true">Repaso de los contornos</span></button>
+        <button data-group="1"><img loading="lazy" src="/img/corte-fade-clasico.webp" alt="Fade clásico"><span aria-hidden="true">Fade clásico</span></button>
+        <button data-group="2"><img loading="lazy" src="/img/espejo-led.webp" alt="Los nuevos tocadores"><span aria-hidden="true">Los nuevos tocadores</span></button>
+        <button data-group="1"><img loading="lazy" src="/img/cliente-feliz.webp" alt="El resultado"><span aria-hidden="true">El resultado</span></button>
+        <button data-group="2"><img loading="lazy" src="/img/nueva-equipo-trabajando.webp" alt="El equipo de The Brothers"><span aria-hidden="true">El equipo de The Brothers</span></button>
+        <button data-group="2"><img loading="lazy" src="/img/sillones.webp" alt="Sillones clásicos"><span aria-hidden="true">Sillones clásicos</span></button>
+        <button data-group="2"><img loading="lazy" src="/img/nueva-salon.webp" alt="La nueva barbería"><span aria-hidden="true">La nueva barbería</span></button>
+      </div>
+      <div class="center"><a class="btn outline ig" href="https://www.instagram.com/the.brothers2016/" target="_blank" rel="noopener noreferrer">Más en Instagram · @the.brothers2016</a></div>
+    </section>
+  </div>
+  <div class="facts"><div class="wrap"><div><b>4,6 <svg class="icon" aria-hidden="true"><use href="#i-Star"/></svg></b>445 reseñas en Google</div><div><b>2016</b>en Usera, Madrid</div><div><b>7</b>barberos</div><div><b>20</b>servicios</div></div></div>
+  <section class="wrap block split" id="visita">
+    <div>
+      <div class="kicker">Visítanos</div><h2>Marcelo Usera,<br><em>115.</em></h2>
+      <p id="hours"></p>
+      <div class="row schedule">Lunes a sábado <b>10:00 – 21:00</b></div>
+      <div class="row schedule">Domingo <b>Cerrado</b></div>
+      <div class="features">
+        <a class="maps" href="https://www.google.com/maps/search/?api=1&amp;query=The+Brothers+Barber+Shop+Marcelo+Usera+115+Madrid" target="_blank" rel="noopener noreferrer"><i><svg class="icon" aria-hidden="true"><use href="#i-MapPin"/></svg></i><div><b>Calle de Marcelo Usera 115, Bajo</b>Usera · 28026 Madrid · Cómo llegar <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></div></a>
+        <a href="/tarjeta"><i><svg class="icon" aria-hidden="true"><use href="#i-ContactRound"/></svg></i><div><b>Tarjeta digital</b>Reservas y redes oficiales</div></a>
+        <a class="ig" href="https://www.instagram.com/the.brothers2016/" target="_blank" rel="noopener noreferrer"><i><svg class="icon" aria-hidden="true"><use href="#i-Instagram"/></svg></i><div><b>@the.brothers2016</b>Ver Instagram <svg class="icon" aria-hidden="true"><use href="#i-ArrowUpRight"/></svg></div></a>
+      </div>
+    </div>
+    <div class="location"><iframe loading="lazy" title="Ubicación de The Brothers en Usera" src="https://www.google.com/maps?q=Calle%20de%20Marcelo%20Usera%20115%2C%2028026%20Madrid&amp;z=17&amp;hl=es&amp;output=embed"></iframe>
+      <a class="maps" href="https://www.google.com/maps/search/?api=1&amp;query=The+Brothers+Barber+Shop+Marcelo+Usera+115+Madrid" target="_blank" rel="noopener noreferrer"><img src="/img/fachada-calle.webp" loading="lazy" alt="Entrada de The Brothers en la calle de Marcelo Usera 115, Madrid. Cómo llegar"></a></div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot"><a href="#inicio"><span class="sign lockup"><img loading="lazy" src="/img/logo-lockup.webp" alt="The Brothers · Inicio"></span></a>
+    <div><div class="kicker">Barbería</div><a href="#servicios">Servicios y precios</a><a href="#equipo">Equipo</a><a href="#galeria">Galería</a><a href="#reservar">Reservar cita</a></div>
+    <div><div class="kicker">Contacto</div><a class="maps" href="https://www.google.com/maps/search/?api=1&amp;query=The+Brothers+Barber+Shop+Marcelo+Usera+115+Madrid" target="_blank" rel="noopener noreferrer">Calle de Marcelo Usera 115, Bajo · Madrid</a><a href="tel:+34632818219">Teléfono · 632 81 82 19</a><a href="https://wa.me/34632818219" target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="fb" href="https://www.facebook.com/108980704849797" target="_blank" rel="noopener noreferrer">Facebook</a><a class="ig" href="https://www.instagram.com/the.brothers2016/" target="_blank" rel="noopener noreferrer">Instagram @the.brothers2016</a><a href="/tarjeta">Tarjeta digital</a></div>
+  </div>
+  <div class="wrap legal">© 2026 The Brothers Barbershop · Madrid <a href="#privacidad">Privacidad</a></div>
+</footer>
+<a class="btn float book" href="https://www.fresha.com/es/book-now/the-brothers-barbershop-cee3f1sw/services?lid=1004537&amp;pId=951868" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-CalendarDays"/></svg>Pedir cita</a>
+<a class="btn bubble" href="/tarjeta" aria-label="Tarjeta digital"><svg class="icon" aria-hidden="true"><use href="#i-ContactRound"/></svg></a>
+<dialog id="viewer"><button class="close" aria-label="Cerrar"><svg class="icon" aria-hidden="true"><use href="#i-X"/></svg></button><img alt=""><button class="prev" aria-label="Foto anterior"><svg class="icon" aria-hidden="true"><use href="#i-ChevronLeft"/></svg></button><button class="next" aria-label="Foto siguiente"><svg class="icon" aria-hidden="true"><use href="#i-ChevronRight"/></svg></button></dialog>
+
+<dialog id="privacy"><button class="close" aria-label="Cerrar"><svg class="icon" aria-hidden="true"><use href="#i-X"/></svg></button><h3>Privacidad</h3>
+  <p>Las reservas se tramitan en Fresha. Esta página no recoge los datos de tu cita ni guarda tus datos de pago.</p>
+  <p>Al cargar el mapa, el navegador se conecta con Google Maps. Los enlaces a redes sociales y servicios de contacto abren páginas externas que aplican sus propias políticas de privacidad.</p>
+</dialog>
+</body>
+</html>
+
+

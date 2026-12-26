@@ -1,0 +1,97 @@
+/* Shared branding, typography and gold reflections come from the home page. */
+.digital{
+  min-height:100svh;display:grid;place-items:center;isolation:isolate;
+  background:radial-gradient(ellipse at 75% 30%,#5a351c47,transparent 58%),var(--black);
+}
+.digital:before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
+  background:radial-gradient(circle,#ecac516b .7px,transparent 1px) 0 0/5px 5px,
+    url("/img/nueva-salon.webp") center/cover;
+  mask-image:linear-gradient(120deg,#0003,transparent 54%,#0002);
+}
+.digital main{
+  width:min(88%,1060px);display:grid;align-items:center;grid-template-columns: .85fr 1.15fr;
+  gap:20px 8%;padding-bottom:32px;
+}
+.digital .bar{grid-column:1/-1;border-bottom:1px solid var(--line)}
+.digital .tools{padding:1px;color:var(--gold)}
+.card-photo{
+  grid-column:2;grid-row:2;position:relative;
+  border:1px solid #deb35877;padding:7px 7px 0;border-radius:17px;background:#13100d;
+  box-shadow:0 18px 65px #0008,0 0 44px #ff9a1926;
+}
+.gallery{position:relative;overflow:hidden;border-radius:11px 11px 4px 4px;aspect-ratio:941/836}
+.gallery img{position:absolute;width:100%;height:100%;inset:0;opacity:0;transition:opacity .85s}
+.gallery img.active{opacity:1}
+.caption{display:flex;align-items:center;justify-content:space-between;padding:6px 12px 6px 15px}
+.caption .kicker{display:flex;margin:0;font-size:clamp(13px,1.3vw,16px);letter-spacing:.105em}
+.caption .kicker:before{
+  width:21px;height:11px;transform:skewX(-31deg);border-radius:0;
+  background:repeating-linear-gradient(90deg,currentColor 0 4px,transparent 4px 8px)
+}
+.slides:not([hidden]){display:flex;align-items:center}
+.slides button{display:grid;place-items:center;width:29px;height:42px}
+.slides button[aria-pressed]:before{content:"";width:20px;height:3px;background:#ffffff48}
+.slides button[aria-pressed=true]:before{background:var(--gold);box-shadow:0 0 8px #f7a51666}
+#autoplay svg{width:14px;fill:currentColor}
+#autoplay.paused svg:first-child,#autoplay:not(.paused) svg:last-child{display:none}
+.card-content{grid-area:2/1;min-width:0}
+.digital h1{font-size:clamp(78px,min(7.7vw,10svh),110px);margin:8px 0 25px}
+.digital h1 em{text-shadow:0 0 23px #ffae3244}
+.digital .actions .btn{width:100%;margin:0;gap:12px;justify-content:flex-start;font-size:23px;padding:13px 20px}
+.digital nav{display:grid;grid-template-columns:1fr 1fr;gap:0 6%;color:var(--cream)}
+.digital nav a,.home{display:flex;align-items:center;gap:10px;font-size:21px;letter-spacing:.03em;min-height:56px;padding:0;border-bottom:1px solid var(--line)}
+.digital nav a svg{color:var(--gold)}
+.digital nav a svg:first-child{width:20px}
+.digital nav a svg:last-child,.digital .actions svg:last-child{margin-left:auto;transition:transform .2s}
+.digital nav a svg:last-child{width:16px;opacity:.75}
+.digital a:hover svg:last-child{transform:translate(2px,-2px)}
+.digital .map{grid-column:1/-1;min-height:78px}
+.map small{display:block;color:var(--muted);font-size:16px;letter-spacing:.04em}
+.home{margin-top:7px;color:var(--gold);justify-content:center;border:0;font-size:18px}
+.home svg{width:17px}
+.home:hover{color:var(--cream)}
+#status:not(:empty){position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--gold);color:#111;padding:10px 20px;white-space:nowrap;border-radius:8px}
+@media(max-width:850px){
+  .digital main{width:min(92%,465px);display:block;padding-bottom:max(10px,env(safe-area-inset-bottom))}
+  .digital .bar{height:68px;border:0}
+  .digital .tools button{width:46px;height:46px}
+  .digital .brand{font-size:25px}
+  .digital .brand img{width:23px}
+  .digital .brand small{font-size:10px}
+  .card-photo{padding:5px 5px 0;border-radius:13px}
+  .gallery{aspect-ratio:1.55;border-radius:8px 8px 3px 3px}
+  .gallery img{object-position:center top}
+  .caption{padding:0 4px 0 8px}
+  .caption .kicker{font-size:15px;letter-spacing:.055em;gap:4px}
+  .caption .kicker:before{margin-right:4px}
+  .slides button{width:44px;height:46px}
+  .slides button[aria-pressed]:before{width:30px}
+  #autoplay svg{width:18px}
+  .digital h1{margin:20px 0 16px;font-size:min(12.45vw,64px);letter-spacing:0}
+  .digital h1 em,.digital h1 span:last-child{display:inline-block}
+  .digital .actions .btn{min-height:68px;padding:12px 17px;font-size:28px}
+  .digital .actions svg,.digital nav a svg:first-child{width:25px;height:25px;flex:none}
+  .digital nav{gap:10px;margin-top:10px}
+  .digital nav a,.home{
+    min-height:62px;padding:9px 14px;gap:10px;line-height:1.07;
+    font-size:clamp(21px,6.1vw,25px);letter-spacing:.015em;
+    border:1px solid #e6bc6647;border-radius:8px;background:#1f1a14eb;
+  }
+  .digital nav a:not(.map){justify-content:center}
+  .digital nav a:not(.map) svg:last-child{display:none}
+  .digital nav .map{min-height:74px}
+  .digital nav .map svg:last-child,.digital .home svg{width:21px;height:21px}
+  .map small{margin-top:4px;font-size:clamp(15px,4.2vw,18px)}
+  .digital .home{margin-top:10px;background:transparent;font-size:22px}
+  .digital nav a:is(:hover,:active),.digital .home:is(:hover,:active){background:#322413;border-color:var(--gold)}
+}
+@media(max-width:459px){
+  .caption .kicker span{display:none}
+}
+@media(max-width:365px){
+  .digital nav a{padding-inline:7px;gap:6px}
+  .caption .kicker:before{display:none}
+  .caption .kicker{letter-spacing:.04em}
+}
+@media(prefers-reduced-motion:reduce){.gallery img{transition:none}}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 416" width="416" height="416">
+  <title>The Brothers Barbershop</title>
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2=".42" y2="1">
+      <stop stop-color="#df9f36"/>
+      <stop offset=".48" stop-color="#ffda79"/>
+      <stop offset="1" stop-color="#dc9d32"/>
+    </linearGradient>
+  </defs>
+  <rect width="416" height="416" rx="89" fill="#130f0a"/>
+  <!-- Monograma de la cabecera. La navaja se ensancha para conservarse a 16 px. -->
+  <g transform="translate(82 23)" fill="url(#gold)" fill-rule="evenodd">
+    <path d="M37 0H147C199 0 232 34 232 82C232 111 219 129 195 145L28 257Q18 264 18 280L18 287L208 155L231 153L231 165L39 301V317L28 324L0 306V268Q0 259 10 251L19 244L23 219Q24 208 37 198Z
+             M97 54V154L157 113Q171 104 171 83Q171 54 143 54Z"/>
+    <path d="M37 321L97 280V314H140Q172 314 172 281V266Q172 250 159 237L217 199L232 209V286Q232 370 148 370H37Z"/>
+  </g>
+</svg>

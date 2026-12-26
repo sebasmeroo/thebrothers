@@ -1,0 +1,96 @@
+/* Team backdrop */
+#equipo{position:relative;isolation:isolate;overflow:hidden;background:var(--black)}
+#equipo:before,.shop-light{
+  position:absolute;pointer-events:none;inset:0;z-index:-1;
+}
+#equipo:before{
+  content:"";
+  background:linear-gradient(180deg,var(--black),transparent 36%,var(--black) 100%),
+    url("img/fachada-calle.webp") center 43%/cover;
+  filter:grayscale(1);opacity:.085;
+}
+#equipo:after{
+  position:absolute;content:"";inset:0;pointer-events:none;z-index:-1;
+  background:radial-gradient(ellipse at 50% 20%,#e9953112,transparent 58%),
+    radial-gradient(#ffc66348 .7px, transparent 1px) 0 0/5px 5px;
+  mask-image:linear-gradient(100deg,#0009,transparent 24%,transparent 76%,#0007);
+}
+#equipo .team{margin-top:clamp(40px,5vw,76px);row-gap:clamp(38px,4vw,60px)}
+.team h3{margin-top:24px;letter-spacing:.015em}
+.team small{margin-top:5px}
+.team span{margin-top:7px}
+
+/* Warm lettering and backlit brass signage. */
+:root:not([data-mode=day]){
+  --brass-light:drop-shadow(0 0 3px #ffcc5e77) drop-shadow(0 0 14px #ff990a77);
+  --neon:0 0 12px #ffbb4938,0 0 32px #ffa52a26;
+}
+.brand img,.foot img,#card img,.monogram{
+  filter:var(--brass-light,none);transition:filter .45s;
+}
+:root:not([data-mode=day]) .monogram{
+  filter:brightness(1.16) drop-shadow(0 0 6px #ffbf4577) drop-shadow(0 0 25px #ff9a118f);
+}
+
+:root:not([data-mode=day]) h1 em{
+  color:#ffd579;
+  text-shadow:0 0 6px #ffbb4929,0 0 22px #ffae3261,0 0 56px #ef891326;
+}
+:root:not([data-mode=day]) :is(h2 em,.brand small,.signature,.label b,.facts b){
+  color:#f3c469;text-shadow:var(--neon);
+}
+/* The shop's own LED ceiling and street façade carry the texture. */
+.hero{isolation:isolate}
+.shop-light{
+  z-index:-1;left:39%;background:url("img/nueva-salon.webp") 48% 26%/cover;
+  opacity:.39;filter:saturate(.71);
+  mask-image:linear-gradient(90deg,transparent 3%,#0004 27%,#000 58%,#0009),
+    linear-gradient(transparent 0%,#000 30%,#000 59%,transparent 92%);
+  mask-composite:intersect;
+}
+.hero:after{
+  position:absolute;content:"";inset:0;pointer-events:none;z-index:-1;
+  background:radial-gradient(circle,#e9c08077 .65px,transparent 1px) 0 0/5px 5px;
+  mask-image:radial-gradient(ellipse at 97% 60%,#000b,transparent 32%),radial-gradient(ellipse at 1% 27%,#0008,transparent 27%);
+}
+.hero .ceiling{opacity:.64;stroke:#e6b86899}
+.hero .mirror{
+  background:linear-gradient(110deg,#110d09,#17130f 41%,#0d0b09 68%);
+  border-radius:12px;
+  box-shadow:0 38px 75px #000b,0 0 1px 1px #eebb633d,inset 0 0 32px #0006;
+}
+.hero .mirror:after{background:repeating-linear-gradient(130deg,#9c602d 0 13px,#3c2515 13px 26px);width:3%;box-shadow:-1px 0 #f6b6697a}
+.hero .label{border-radius:8px;border-color:#e4b45852}
+.hero .kicker:before,.block .kicker:before,.barber-stripes{
+  display:inline-block;flex:none;width:26px;height:13px;border-radius:0;
+  background:repeating-linear-gradient(90deg,var(--gold) 0 5px,transparent 5px 10px);
+  transform:skewX(-31deg);
+}
+.barber-stripes{width:76px;height:12px;opacity:.76;position:absolute;left:50%;margin-left:-38px}
+.foot .kicker:before{display:none}
+.actions .btn,.tools .btn,.float{background:linear-gradient(112deg,#e4ab45,#ffdc85 54%,#eab553);background-size:140% 100%;transition:background-position .45s,box-shadow .35s,transform .35s}
+.actions .btn{border-radius:2px;clip-path:polygon(0 0,100% 0,100% calc(100% - 13px),calc(100% - 13px) 100%,0 100%)}
+.actions .btn:is(:hover,:focus-visible),.tools .btn:hover,.float:hover{background-position:right}
+.actions .btn:focus-visible{outline-offset:-4px;outline-color:var(--black)}
+.ticker{background:linear-gradient(112deg,#edb448,#ffda88,#eab451);border:0}
+.ticker span:after{height:20px;width:12px;background:linear-gradient(to right,#1a120b 0 31%,transparent 31% 66%,#1a120b 66%);border-radius:0;transform:skewX(-27deg);vertical-align:-2px}
+#galeria .kicker,#equipo .kicker{gap:15px}
+#equipo .kicker:after{content:"";height:13px;width:26px;transform:skewX(-31deg);background:repeating-linear-gradient(90deg,var(--gold) 0 5px,transparent 5px 10px)}
+#photos>*{border-radius:6px}
+#photos button:focus-visible{outline-color:var(--gold)}
+#photos button span{border-bottom:3px solid var(--accent)}
+[data-mode=day] .shop-light{opacity:.15}
+[data-mode=day] .hero .mirror{box-shadow:0 22px 65px #52391544}
+[data-mode=day] #equipo:before{opacity:.05}
+@media(max-width:800px){
+  .barber-stripes{display:none}
+  .shop-light{left:0;opacity:.24;background-position:14% 20%;background-size:auto 78%;background-repeat:no-repeat;
+    mask-image:linear-gradient(105deg,transparent 2%,#0002 28%,#000 80%),linear-gradient(transparent,#000 22%,#000 63%,transparent 78%)}
+  .hero .kicker:before,.block .kicker:before,#equipo .kicker:after{width:19px;height:11px;background-size:7px 100%;background-image:linear-gradient(90deg,var(--gold) 0 4px,transparent 4px)}
+  .team small{margin-top:4px}
+  #equipo:before{background-size:auto 65%;background-position:center 25%;background-repeat:no-repeat;opacity:.055}
+}
+
+body.viewing-team :is(.float,.bubble){visibility:hidden;opacity:0;pointer-events:none}
+
+

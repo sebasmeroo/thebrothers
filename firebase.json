@@ -1,0 +1,94 @@
+{
+  "hosting": {
+    "site": "thebrothers-6dc88",
+    "public": "public",
+    "ignore": [
+      "**/.*",
+      "**/node_modules/**",
+      "img/insignia-original.png",
+      "img/tarjeta-*.webp"
+    ],
+    "rewrites": [
+      {
+        "source": "/tarjeta",
+        "destination": "/tarjeta.html"
+      },
+      {
+        "source": "/tarjeta/",
+        "destination": "/tarjeta.html"
+      },
+      {
+        "source": "/galeria",
+        "destination": "/index.html"
+      },
+      {
+        "source": "/galeria/",
+        "destination": "/index.html"
+      },
+      {
+        "source": "/servicios",
+        "destination": "/index.html"
+      },
+      {
+        "source": "/servicios/**",
+        "destination": "/index.html"
+      },
+      {
+        "source": "/contacto",
+        "destination": "/index.html"
+      },
+      {
+        "source": "/contacto/",
+        "destination": "/index.html"
+      },
+      {
+        "source": "/privacidad",
+        "destination": "/index.html"
+      },
+      {
+        "source": "/privacidad/",
+        "destination": "/index.html"
+      },
+      {
+        "source": "/en-construccion",
+        "destination": "/index.html"
+      },
+      {
+        "source": "/en-construccion/",
+        "destination": "/index.html"
+      }
+    ],
+    "headers": [
+      {
+        "source": "**",
+        "headers": [
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          }
+        ]
+      }
+    ]
+  },
+  "emulators": {
+    "hosting": {
+      "host": "127.0.0.1",
+      "port": 4799
+    },
+    "ui": {
+      "enabled": false
+    },
+    "hub": {
+      "port": 4415,
+      "host": "127.0.0.1"
+    },
+    "logging": {
+      "port": 4515,
+      "host": "127.0.0.1"
+    }
+  }
+}
